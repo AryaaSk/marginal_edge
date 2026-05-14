@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# user-data home (created when the app first runs)
+.betfair-edge/
+
+# NOTE: `seed/` is intentionally NOT ignored. The raw CSVs and the
+# pre-executed example-pipeline artifacts ship with the repo so a fresh
+# clone + `npm install` + `npm run dev` works without any setup.
+# If you want to rebuild everything from scratch:  npm run rebuild-seed

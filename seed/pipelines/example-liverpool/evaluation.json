@@ -1,0 +1,83 @@
+{
+  "inputHash": "4c4825dd41f1850e7e37c047d7f8dd959171e95f67987373c73bbc053d30a08b",
+  "computedAt": "2026-01-01T00:00:00.000Z",
+  "body": {
+    "modelName": "Probability that Liverpool wins a game",
+    "numSamples": 54,
+    "logLoss": {
+      "mean": 0.527192937749279,
+      "ciLow": 0.4282949089912556,
+      "ciHigh": 0.638133485559711
+    },
+    "brier": {
+      "mean": 0.1760451168116187,
+      "ciLow": 0.13201738921286604,
+      "ciHigh": 0.2250937555262032
+    },
+    "accuracy": 0.7222222222222222,
+    "calibration": [
+      {
+        "bucket": "0.10–0.20",
+        "avgPredicted": 0.17141025641025645,
+        "actualRate": 0,
+        "count": 1
+      },
+      {
+        "bucket": "0.20–0.30",
+        "avgPredicted": 0.27020673226555575,
+        "actualRate": 0,
+        "count": 3
+      },
+      {
+        "bucket": "0.30–0.40",
+        "avgPredicted": 0.35295298724274704,
+        "actualRate": 0.6666666666666666,
+        "count": 6
+      },
+      {
+        "bucket": "0.50–0.60",
+        "avgPredicted": 0.5629759678144276,
+        "actualRate": 0.375,
+        "count": 8
+      },
+      {
+        "bucket": "0.60–0.70",
+        "avgPredicted": 0.6634364843230246,
+        "actualRate": 0.7857142857142857,
+        "count": 14
+      },
+      {
+        "bucket": "0.70–0.80",
+        "avgPredicted": 0.7537336431826217,
+        "actualRate": 0.8333333333333334,
+        "count": 12
+      },
+      {
+        "bucket": "0.80–0.90",
+        "avgPredicted": 0.8557243799101415,
+        "actualRate": 0.875,
+        "count": 8
+      },
+      {
+        "bucket": "0.90–1.00",
+        "avgPredicted": 0.926074367334265,
+        "actualRate": 1,
+        "count": 2
+      }
+    ],
+    "vsBaseline": {
+      "logLossDelta": {
+        "mean": 0.00612762804904171,
+        "ciLow": -0.022601376666133006,
+        "ciHigh": 0.0351642935288079
+      },
+      "brierDelta": {
+        "mean": 0.0035728164155919583,
+        "ciLow": -0.008517559750394225,
+        "ciHigh": 0.016284057165015527
+      },
+      "significant": false
+    },
+    "failedRecords": []
+  }
+}

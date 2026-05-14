@@ -1,0 +1,134 @@
+{
+  "items": [
+    {
+      "id": "raw_pl_1516_v1aH3zZk",
+      "filename": "pl-1516.csv",
+      "source": "football-data.co.uk E0 1516",
+      "type": "text/csv",
+      "description": "English Premier League 2015-16",
+      "tags": [
+        "football-data.co.uk",
+        "premier-league",
+        "season-1516"
+      ],
+      "fetchedAt": "2026-05-13T23:35:31.538Z"
+    },
+    {
+      "id": "raw_pl_1617_X2bF4qWp",
+      "filename": "pl-1617.csv",
+      "source": "football-data.co.uk E0 1617",
+      "type": "text/csv",
+      "description": "English Premier League 2016-17",
+      "tags": [
+        "football-data.co.uk",
+        "premier-league",
+        "season-1617"
+      ],
+      "fetchedAt": "2026-05-13T23:35:31.702Z"
+    },
+    {
+      "id": "raw_pl_1718_J9cR5sNt",
+      "filename": "pl-1718.csv",
+      "source": "football-data.co.uk E0 1718",
+      "type": "text/csv",
+      "description": "English Premier League 2017-18",
+      "tags": [
+        "football-data.co.uk",
+        "premier-league",
+        "season-1718"
+      ],
+      "fetchedAt": "2026-05-13T23:35:31.775Z"
+    },
+    {
+      "id": "raw_pl_1819_M7eL6yVu",
+      "filename": "pl-1819.csv",
+      "source": "football-data.co.uk E0 1819",
+      "type": "text/csv",
+      "description": "English Premier League 2018-19",
+      "tags": [
+        "football-data.co.uk",
+        "premier-league",
+        "season-1819"
+      ],
+      "fetchedAt": "2026-05-13T23:35:31.847Z"
+    },
+    {
+      "id": "raw_pl_1920_K3fT8gQc",
+      "filename": "pl-1920.csv",
+      "source": "football-data.co.uk E0 1920",
+      "type": "text/csv",
+      "description": "English Premier League 2019-20",
+      "tags": [
+        "football-data.co.uk",
+        "premier-league",
+        "season-1920"
+      ],
+      "fetchedAt": "2026-05-13T23:35:31.971Z"
+    },
+    {
+      "id": "raw_pl_2021_B6hP9rZx",
+      "filename": "pl-2021.csv",
+      "source": "football-data.co.uk E0 2021",
+      "type": "text/csv",
+      "description": "English Premier League 2020-21",
+      "tags": [
+        "football-data.co.uk",
+        "premier-league",
+        "season-2021"
+      ],
+      "fetchedAt": "2026-05-13T23:35:32.079Z"
+    },
+    {
+      "id": "raw_pl_2122_D4jM2wEa",
+      "filename": "pl-2122.csv",
+      "source": "football-data.co.uk E0 2122",
+      "type": "text/csv",
+      "description": "English Premier League 2021-22",
+      "tags": [
+        "football-data.co.uk",
+        "premier-league",
+        "season-2122"
+      ],
+      "fetchedAt": "2026-05-13T23:35:32.205Z"
+    },
+    {
+      "id": "raw_pl_2223_S1nU7kYf",
+      "filename": "pl-2223.csv",
+      "source": "football-data.co.uk E0 2223",
+      "type": "text/csv",
+      "description": "English Premier League 2022-23",
+      "tags": [
+        "football-data.co.uk",
+        "premier-league",
+        "season-2223"
+      ],
+      "fetchedAt": "2026-05-13T23:35:32.298Z"
+    },
+    {
+      "id": "raw_pl_2324_R8oV5xHb",
+      "filename": "pl-2324.csv",
+      "source": "football-data.co.uk E0 2324",
+      "type": "text/csv",
+      "description": "English Premier League 2023-24",
+      "tags": [
+        "football-data.co.uk",
+        "premier-league",
+        "season-2324"
+      ],
+      "fetchedAt": "2026-05-13T23:35:32.456Z"
+    },
+    {
+      "id": "raw_pl_2425_T9pW3zCd",
+      "filename": "pl-2425.csv",
+      "source": "football-data.co.uk E0 2425",
+      "type": "text/csv",
+      "description": "English Premier League 2024-25",
+      "tags": [
+        "football-data.co.uk",
+        "premier-league",
+        "season-2425"
+      ],
+      "fetchedAt": "2026-05-13T23:35:32.569Z"
+    }
+  ]
+}
