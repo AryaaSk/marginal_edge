@@ -47,3 +47,4 @@ next-env.d.ts
 # pre-executed example-pipeline artifacts ship with the repo so a fresh
 # clone + `npm install` + `npm run dev` works without any setup.
 # If you want to rebuild everything from scratch:  npm run rebuild-seed
+.gstack/
